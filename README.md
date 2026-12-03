@@ -154,6 +154,7 @@ Reviving R software with AI.
 | [MASSTIMATE](https://renova-r.r-universe.dev/MASSTIMATE) | Body Mass Estimation Equations for Vertebrates. | [2.0.1.9001](https://github.com/renova-r/MASSTIMATE/releases/tag/renova-2.0.1.9001) | 0 errors, 0 warnings, 2 notes. 21 frozen cases match target and history. R-universe building. |
 | [kdist](https://renova-r.r-universe.dev/kdist) | K-Distribution and Weibull Paper. | [0.2.9001](https://github.com/renova-r/kdist/releases/tag/renova-0.2.9001) | 0 errors, 0 warnings, 2 notes. 4 frozen cases match target and history. R-universe building. |
 | [OBMbpkg](https://renova-r.r-universe.dev/OBMbpkg) | Estimate the Population Size for the Mb Capture-Recapture Model. | [1.0.0.9001](https://github.com/renova-r/OBMbpkg/releases/tag/renova-1.0.0.9001) | 0 errors, 0 warnings, 2 notes. 1 frozen cases match target and history. R-universe building. |
+| [BoolFilter](https://renova-r.r-universe.dev/BoolFilter) | Optimal Estimation of Partially Observed Boolean Dynamical Systems. | [1.0.0.9001](https://github.com/renova-r/BoolFilter/releases/tag/renova-1.0.0.9001) | 0 errors, 0 warnings, 2 notes. 10 frozen cases match target and history. R-universe building. |
 
 Validation uses R 4.6.2 on Linux. Each release includes its check log, NOTE remarks and frozen-output comparisons, with any reviewed historical differences documented.
 
